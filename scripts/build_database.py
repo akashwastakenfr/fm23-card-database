@@ -16,33 +16,40 @@ Only reads public pages; re-running reuses cached HTML in .cache/.
 
 from __future__ import annotations
 
+import argparse
 import hashlib
 import html as html_mod
 import json
 import re
 import sqlite3
+import sys
 import time
 import urllib.error
 import urllib.request
 from pathlib import Path
+
+try:  # Python 3.11+
+    import tomllib
+except ImportError:  # Python 3.10 fallback for our simple config shape
+    tomllib = None
 
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
 CACHE = ROOT / ".cache"
 BASE = "https://fifaprizee.com"
 
-PROGRAMS = [
-    # id on FC Prizee, short key, display name, max cards to keep
+DEFAULT_PROGRAMS = [
     {"id": 42, "key": "world_cup", "name": "World Cup", "limit": 60},
     {"id": 58, "key": "tots_2023", "name": "TOTS 2023", "limit": 40},
     {"id": 66, "key": "trophy_titan", "name": "Trophy Titan", "limit": 999},
 ]
 
-# Marquee World Cup cards requested explicitly (Messi / Neymar / Ronaldo).
-FEATURED_IDS = {
+DEFAULT_FEATURED_IDS = {
     19800004, 19800083, 19800548, 19801345, 19801397,
     19801659, 19801660, 19801723, 19801724, 19801855, 19801871,
 }
+
+CONFIG_PATH = ROOT / "config.toml"
 
 STAT_LABELS = {
     "ACC": "Acceleration", "FIN": "Finishing", "LSA": "Long Shots",
@@ -92,6 +99,87 @@ def text_of(data: bytes) -> str:
 
 def unescape(value: str) -> str:
     return html_mod.unescape(value).strip()
+
+
+def parse_simple_toml(data: str) -> dict:
+    """Minimal TOML reader for config.toml when tomllib is unavailable."""
+    result: dict = {"programs": []}
+    current: dict | None = None
+    key = ""
+    for raw in data.splitlines():
+        line = raw.split("#", 1)[0].strip()
+        if not line:
+            continue
+        if line.startswith("[[") and line.endswith("]]"):
+            current = {}
+            result.setdefault("programs", []).append(current)
+        elif line.startswith("[") and line.endswith("]"):
+            current = None
+        elif "=" in line:
+            key, value = line.split("=", 1)
+            key, value = key.strip(), value.strip()
+            if value.startswith("[") and value.endswith("]"):
+                parsed = [
+                    int(item.strip().strip('"\''))
+                    for item in value[1:-1].split(",")
+                    if item.strip()
+                ]
+            elif value.isdigit():
+                parsed = int(value)
+            elif value in {"true", "false"}:
+                parsed = value == "true"
+            else:
+                parsed = value.strip('"\'')
+            if current is not None:
+                current[key] = parsed
+            elif key == "featured_ids":
+                result[key] = parsed
+            else:
+                result[key] = parsed
+    return result
+
+
+def load_config(path: Path) -> dict:
+    """Read config.toml, falling back to sensible defaults for missing keys."""
+    if path.exists():
+        raw = path.read_text(encoding="utf-8")
+        config = tomllib.loads(raw) if tomllib else parse_simple_toml(raw)
+    else:
+        print(f"[!] {path} not found - using built-in defaults", file=sys.stderr)
+        config = {}
+    config.setdefault("mode", "selected")
+    config.setdefault("fetch_all_cards", False)
+    config.setdefault("card_ids", [])
+    config.setdefault("featured_ids", sorted(DEFAULT_FEATURED_IDS))
+    config.setdefault("programs", DEFAULT_PROGRAMS)
+    config["featured_ids"] = set(int(i) for i in config["featured_ids"])
+    config["card_ids"] = set(int(i) for i in config["card_ids"])
+    return config
+
+
+def slugify(name: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "program"
+
+
+def discover_programs() -> list[dict]:
+    """List every FM23 program visible on the source site."""
+    page_html = text_of(get(f"{BASE}/22/programs", "programs.html"))
+    matches = re.findall(
+        r"href='/22/program\?id=(\d+)'.{0,700}?<h3>([^<]+)</h3>\((\d+) cards\)",
+        page_html,
+        re.S,
+    )
+    programs = [
+        {"id": int(pid), "key": slugify(name), "name": name.strip(), "limit": 10 ** 9}
+        for pid, name, _ in matches
+    ]
+    seen: set[int] = set()
+    unique = []
+    for program in programs:
+        if program["id"] not in seen:
+            seen.add(program["id"])
+            unique.append(program)
+    return unique
 
 
 def program_cards(program: dict) -> list[dict]:
@@ -224,7 +312,7 @@ def sha256(path: Path) -> str:
     return digest.hexdigest()
 
 
-def build_db(cards: list[dict], asset_rows: list[dict]) -> None:
+def build_db(cards: list[dict], asset_rows: list[dict], programs: list[dict]) -> None:
     db_path = ROOT / "database.db"
     if db_path.exists():
         db_path.unlink()
@@ -301,13 +389,13 @@ def build_db(cards: list[dict], asset_rows: list[dict]) -> None:
         [
             ("title", "FIFA Mobile 23 Card Database"),
             ("source", "https://fifaprizee.com/22/"),
-            ("programs", "World Cup, TOTS 2023, Trophy Titan"),
+            ("programs", ", ".join(program["name"] for program in programs)),
             ("cards", str(len(cards))),
             ("schema_version", "1"),
         ],
     )
 
-    for program in PROGRAMS:
+    for program in programs:
         count = sum(1 for card in cards if card["program_id"] == program["id"])
         conn.execute(
             "INSERT INTO programs(id,key,name,source_url,card_count) VALUES (?,?,?,?,?)",
@@ -394,22 +482,56 @@ def build_db(cards: list[dict], asset_rows: list[dict]) -> None:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Build the FIFA Mobile 23 card database")
+    parser.add_argument(
+        "--config", type=Path, default=CONFIG_PATH,
+        help="config file (default: config.toml in the repo root)",
+    )
+    args = parser.parse_args()
+    config = load_config(args.config)
+
     ASSETS.mkdir(parents=True, exist_ok=True)
     CACHE.mkdir(parents=True, exist_ok=True)
 
+    if config["mode"] == "all_programs":
+        programs = discover_programs()
+        config["fetch_all_cards"] = True
+        print(f"[*] Mode=all_programs: {len(programs)} programs discovered", flush=True)
+    else:
+        programs = config["programs"]
+
+    wanted = config["card_ids"]
+    found_ids: set[int] = set()
     selected: list[dict] = []
-    for program in PROGRAMS:
+    seen_ids: set[int] = set()
+
+    for program in programs:
         print(f"[*] {program['name']}: fetching program pages ...", flush=True)
         cards = program_cards(program)
-        print(f"    {len(cards)} cards found, keeping {min(program['limit'], len(cards))}")
-        picked = cards[: program["limit"]]
-        if program["key"] == "world_cup":
+        if wanted:
+            picked = [card for card in cards if card["id"] in wanted]
+        elif config["fetch_all_cards"]:
+            picked = cards
+        else:
+            limit = int(program.get("limit", 10 ** 9))
+            picked = cards[:limit]
+        if not wanted and config["featured_ids"]:
             already = {card["id"] for card in picked}
             picked.extend(
                 card for card in cards
-                if card["id"] in FEATURED_IDS and card["id"] not in already
+                if card["id"] in config["featured_ids"] and card["id"] not in already
             )
-        selected.extend(picked)
+        print(f"    {len(cards)} cards found, keeping {len(picked)}", flush=True)
+        for card in picked:
+            found_ids.add(card["id"])
+            if card["id"] not in seen_ids:
+                seen_ids.add(card["id"])
+                selected.append(card)
+
+    if wanted:
+        missing = sorted(wanted - found_ids)
+        if missing:
+            print(f"[!] Requested card IDs not found in these programs: {missing}", flush=True)
 
     print(f"[*] Fetching details for {len(selected)} players ...", flush=True)
     for index, card in enumerate(selected, 1):
@@ -456,7 +578,7 @@ def main() -> None:
         "title": "FIFA Mobile 23 Card Database",
         "source": "https://fifaprizee.com/22/",
         "programs": [
-            {"id": p["id"], "key": p["key"], "name": p["name"]} for p in PROGRAMS
+            {"id": p["id"], "key": p["key"], "name": p["name"]} for p in programs
         ],
         "players": [
             {
@@ -500,7 +622,7 @@ def main() -> None:
         encoding="utf-8",
     )
 
-    build_db(selected, asset_rows)
+    build_db(selected, asset_rows, programs)
 
     print(
         f"[✓] Done: {len(selected)} players, {len(asset_rows)} assets, "

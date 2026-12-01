@@ -1,0 +1,48 @@
+# FIFA Mobile 23 card scraper configuration
+# The script reads this file on every run. Edit it, then run:
+#   python3 scripts/build_database.py
+#
+# Quick recipes:
+#   - only the cards you want:  set mode = "selected", list programs, and use card_ids
+#   - every card from a program: set fetch_all_cards = true
+#   - every FM23 card on the site: set mode = "all_programs" (31,590 cards, slow!)
+
+# "selected"    = use the [[programs]] list below
+# "all_programs" = discover every program on FC Prizee and fetch ALL of its cards
+mode = "selected"
+
+# Ignore each program's `limit` and take every card in that program.
+fetch_all_cards = false
+
+# Exact card IDs to fetch (from the programs below). Empty = use limit + featured_ids.
+# Example: card_ids = [19801855, 19801659, 19801660]
+card_ids = []
+
+# Always include these IDs even if they fall outside a program's limit.
+featured_ids = [
+    19800004, 19800083, 19800548, 19801345, 19801397,
+    19801659, 19801660, 19801723, 19801724, 19801855, 19801871,
+]
+
+# Programs to scrape when mode = "selected".
+# id   = program id on FC Prizee
+# key  = short name used in the site's filter and in data.json
+# name = display name
+# limit = highest-OVR cards to keep (ignored when fetch_all_cards = true)
+[[programs]]
+id = 42
+key = "world_cup"
+name = "World Cup"
+limit = 60
+
+[[programs]]
+id = 58
+key = "tots_2023"
+name = "TOTS 2023"
+limit = 40
+
+[[programs]]
+id = 66
+key = "trophy_titan"
+name = "Trophy Titan"
+limit = 999

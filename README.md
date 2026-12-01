@@ -23,6 +23,7 @@ SQLite file as a download.
 | `data.json`, `data.js` | Same data as JSON / a `window.FM_DB` script for the static site |
 | `assets/` | Downloaded sprites: `backgrounds/`, `anim/`, `badges/`, `flags/`, `renders/`, `fonts/` |
 | `index.html`, `style.css`, `app.js` | The static website (search, filters, card viewer) |
+| `config.toml` | Choose which programs/cards the scraper fetches (edit before running) |
 | `scripts/build_database.py` | Scraper + database builder (Python 3 standard library only) |
 | `.github/workflows/update-database.yml` | Optional weekly rebuild automation on GitHub |
 
@@ -92,22 +93,67 @@ Requirements: Python 3.10+ (standard library only — no `pip install`), network
 ```sh
 cd fm-db
 python3 scripts/build_database.py
+# or use a different config:
+python3 scripts/build_database.py --config my-config.toml
 ```
 
-The script:
+### Choose the cards you want with `config.toml`
 
-1. Reads all pages of each program listing from [FC Prizee](https://fifaprizee.com/22/)
-   (World Cup id 42, TOTS 2023 id 58, Trophy Titan id 66).
-2. Keeps the highest-OVR cards up to the limits in `PROGRAMS` (60 / 40 / all), plus the
-   marquee card IDs in `FEATURED_IDS`.
+The script reads `config.toml` in the repo root on **every run**. Edit it before running —
+nothing else needs changing.
+
+| Setting | What it does |
+| --- | --- |
+| `mode = "selected"` | Use only the `[[programs]]` listed in the config (default) |
+| `mode = "all_programs"` | Discover **every FM23 program** on the site and fetch all their cards |
+| `fetch_all_cards = true` | Ignore each program's `limit` and take every card in that program |
+| `card_ids = [...]` | Fetch only these exact card IDs; the limits and `featured_ids` are ignored |
+| `featured_ids = [...]` | Always include these IDs even if they fall outside a program's limit |
+| `[[programs]]` `id/key/name/limit` | Program ID on FC Prizee, short key, display name, and how many top-OVR cards to keep |
+
+Common recipes:
+
+**Only specific cards you need** — set `mode = "selected"` and list their IDs:
+
+```toml
+mode = "selected"
+card_ids = [19801855, 19801659, 19801660]   # Messi 108, Ronaldo 106, Neymar 106
+```
+
+**Every card from a chosen program** — set `fetch_all_cards = true`:
+
+```toml
+mode = "selected"
+fetch_all_cards = true
+[[programs]]
+id = 42
+key = "world_cup"
+name = "World Cup"
+limit = 0        # ignored when fetch_all_cards = true
+```
+
+**Every FM23 card on the site** — 47 programs, ~31,590 cards; this takes a long time, creates
+a large `assets/` folder and a large database (and much more `.cache/`):
+
+```toml
+mode = "all_programs"
+```
+
+The script prints how many cards it found/kept and warns about any `card_ids` it couldn't
+locate in the chosen programs.
+
+The rest of the pipeline is the same regardless of configuration:
+
+1. Reads all pages of each chosen program listing from [FC Prizee](https://fifaprizee.com/22/).
+2. Keeps cards per the rules above (highest OVR first, plus any featured IDs).
 3. Fetches each player's detail page: 41 attributes, skill boost, club, nation (mapped from
-   the flag number) and tradable status (detected from the presence of market price data).
+   the flag number) and tradable status (detected from market price data).
 4. Downloads card sprites into `assets/` and records their hashes.
 5. Writes `data.json`, `data.js` and `database.db` from scratch.
 
 Raw HTML is cached in `.cache/` (git-ignored), so re-runs are fast and resilient. To force a
-fresh scrape, delete `.cache/`. To change which cards are included, edit `PROGRAMS` limits and
-`FEATURED_IDS` near the top of `scripts/build_database.py`.
+fresh scrape, delete `.cache/`. The website itself also lets a visitor choose cards live via
+its search box and program filter — the config controls what exists in the database.
 
 On GitHub, `.github/workflows/update-database.yml` runs the same command every Monday at 04:00
 UTC and commits any changes. It can also be triggered manually from the Actions tab.
