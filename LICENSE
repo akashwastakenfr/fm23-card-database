@@ -1,28 +1,39 @@
-BSD 3-Clause License
+ATTRIBUTION AND COMMERCIAL USE LICENSE
+Copyright (c) 2026 akashwastakenfr
 
-Copyright (c) 2026, akash
+This license applies to the original work in this repository: the website code,
+database schema, scraper/configuration, and the assembled database file.
 
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions are met:
+1. PERSONAL, NON-COMMERCIAL USE
+   You may view, use and learn from this project for personal, non-commercial
+   purposes only, provided that you give clear credit to
+   "akashwastakenfr - FIFA Mobile 23 Card Database" and keep this license and
+   the ATTRIBUTION.md notice intact.
 
-1. Redistributions of source code must retain the above copyright notice, this
-   list of conditions and the following disclaimer.
+2. NO DISTRIBUTION WITHOUT CREDIT AND PERMISSION
+   You may NOT copy, mirror, republish, redistribute, sell, or bundle any part
+   of this project - including database.db, data.json, data.js, the card
+   sprites in assets/, or the website - without:
+     (a) visible, prominent credit to akashwastakenfr as the source, and
+     (b) prior written permission from the copyright holder.
+   Removing or altering credit notices is not permitted.
 
-2. Redistributions in binary form must reproduce the above copyright notice,
-   this list of conditions and the following disclaimer in the documentation
-   and/or other materials provided with the distribution.
+3. COMMERCIAL USE REQUIRES PAYMENT
+   Any commercial use, including monetised sites, apps, databases, products,
+   or services built from this project, requires a paid licence and written
+   permission from the copyright holder. Contact: akashwastakenfr@gmail.com.
 
-3. Neither the name of the copyright holder nor the names of its
-   contributors may be used to endorse or promote products derived from
-   this software without specific prior written permission.
+4. THIRD-PARTY CONTENT
+   Player data and card sprites were sourced from FC Prizee
+   (https://fifaprizee.com/22/). FIFA Mobile 23, player names, clubs, logos,
+   likenesses and card artwork belong to EA Sports, FIFA, FIFPRO and the
+   respective clubs and leagues. Those materials are not ours; their owners'
+   rights remain unaffected. See ATTRIBUTION.md.
 
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
-AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
-IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
-FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
-DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
-SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
-CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
-OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+5. NO WARRANTY
+   THIS PROJECT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. The author
+   is not liable for any damages or losses arising from its use.
+
+6. ENFORCEMENT
+   Unauthorised distribution, removal of credit, or commercial use without a
+   licence is a violation of this license and of applicable copyright law.

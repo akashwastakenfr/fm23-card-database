@@ -541,16 +541,17 @@ def main() -> None:
 
     print("[*] Downloading sprite components ...", flush=True)
     asset_paths: dict[str, dict] = {}
+    # destination field -> (source field on the card, asset folder)
     kinds = {
-        "background": "backgrounds",
-        "background_anim": "anim",
-        "badge": "badges",
-        "flag": "flags",
-        "render": "renders",
+        "background": ("background", "backgrounds"),
+        "background_anim": ("background_anim", "anim"),
+        "badge": ("badge", "badges"),
+        "flag": ("flag", "flags"),
+        "render": ("render_url", "renders"),
     }
     for index, card in enumerate(selected, 1):
-        for field, kind in kinds.items():
-            url = card.get(field) or ""
+        for field, (source_field, kind) in kinds.items():
+            url = card.get(source_field) or ""
             if not url:
                 card[field] = ""
                 continue

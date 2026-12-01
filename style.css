@@ -5,6 +5,8 @@
 }
 
 :root {
+  /* Every card dimension is derived from this so the whole site scales cleanly. */
+  --card-size: 256px;
   --bg: #0f1115;
   --panel: #181b22;
   --line: #2a2f3a;
@@ -88,16 +90,16 @@ input:focus, select:focus { outline: 1px solid var(--accent); outline-offset: -1
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(256px, 1fr));
-  gap: 22px;
+  grid-template-columns: repeat(auto-fill, minmax(min(var(--card-size), 100%), 1fr));
+  gap: 18px;
   padding-bottom: 40px;
   justify-items: center;
 }
 
 .card {
   position: relative;
-  width: 256px;
-  height: 256px;
+  width: var(--card-size);
+  height: var(--card-size);
   overflow: hidden;
   border-radius: 4px;
   cursor: pointer;
@@ -114,19 +116,25 @@ input:focus, select:focus { outline: 1px solid var(--accent); outline-offset: -1
   position: absolute;
   top: 0;
   left: 0;
-  width: 256px;
-  height: 256px;
+  width: var(--card-size);
+  height: var(--card-size);
+  background-size: calc(var(--card-size) * 49) var(--card-size);
   background-repeat: no-repeat;
   animation: card-shine 3s steps(45) infinite;
   pointer-events: none;
 }
 @keyframes card-shine {
   from { background-position: 0 0; }
-  to   { background-position: -11520px 0; }
+  to   { background-position: calc(var(--card-size) * -45) 0; }
 }
 
 .card .render { position: absolute; top: 0; left: 0; width: 100%; height: auto; }
-.card .badge { position: absolute; width: 33px; height: 33px; top: 37%; left: 24.5%; }
+.card .badge {
+  position: absolute;
+  width: calc(var(--card-size) * .129);
+  height: calc(var(--card-size) * .129);
+  top: 37%; left: 24.5%;
+}
 .card .flag { position: absolute; width: 14%; top: 50%; left: 24%; }
 
 .card .rating,
@@ -143,10 +151,18 @@ input:focus, select:focus { outline: 1px solid var(--accent); outline-offset: -1
 .card .rating {
   top: 7%; left: 20%; width: 22%;
   font-family: "DIN Condensed", "Arial Narrow", sans-serif;
-  font-size: 47px; font-weight: 700; line-height: 1; font-stretch: condensed;
+  font-size: calc(var(--card-size) * .184);
+  font-weight: 700; line-height: 1; font-stretch: condensed;
 }
-.card .position { top: 27.2%; left: 22%; width: 19%; font-size: 17px; font-weight: 700; }
-.card .name { top: 68%; left: 15%; width: 70%; font-size: 17px; font-weight: 700; white-space: nowrap; overflow: hidden; }
+.card .position {
+  top: 27.2%; left: 22%; width: 19%;
+  font-size: calc(var(--card-size) * .0664); font-weight: 700;
+}
+.card .name {
+  top: 68%; left: 15%; width: 70%;
+  font-size: calc(var(--card-size) * .0664); font-weight: 700;
+  white-space: nowrap; overflow: hidden;
+}
 
 .meta-line {
   grid-column: 1 / -1;
@@ -215,8 +231,29 @@ input:focus, select:focus { outline: 1px solid var(--accent); outline-offset: -1
 .stat-cols { columns: 2; column-gap: 28px; }
 .stat-cols table { break-inside: avoid; }
 
+@media (max-width: 900px) {
+  :root { --card-size: 220px; }
+}
+
 @media (max-width: 600px) {
+  :root { --card-size: 180px; }
+  .wrap { padding: 0 14px; }
+  .head-inner { padding-top: 18px; padding-bottom: 18px; }
+  h1 { font-size: 19px; }
+  .sub { font-size: 12px; }
+  .tools { gap: 10px; padding: 16px 0; }
   input[type="search"] { min-width: 0; width: 100%; }
   .field { width: 100%; }
+  .count { width: 100%; margin-left: 0; }
+  .grid { gap: 12px; }
+  .modal { padding: 8px; }
+  .modal-body { padding: 16px; }
+  .detail { gap: 16px; }
+  .detail h2 { font-size: 20px; }
   .stat-cols { columns: 1; }
+  .foot { flex-direction: column; }
+}
+
+@media (max-width: 380px) {
+  :root { --card-size: 150px; }
 }

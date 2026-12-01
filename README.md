@@ -168,8 +168,17 @@ UTC and commits any changes. It can also be triggered manually from the Actions 
 
 Local preview: `python3 -m http.server 8000`, then open `http://localhost:8000`.
 
-## Credits & disclaimer
+## License, credits & disclaimer
 
-See [ATTRIBUTION.md](ATTRIBUTION.md). Card data and sprites come from FC Prizee; FIFA Mobile
-23 and all associated names, logos and artwork belong to EA Sports and their respective owners.
-This is an unofficial, non-commercial reference project, not affiliated with EA or FIFA.
+This project is **not public-domain**. See [LICENSE](LICENSE) for the full terms:
+
+- Personal, non-commercial use is allowed **only with clear credit** to
+  `akashwastakenfr – FIFA Mobile 23 Card Database`.
+- **No distribution, mirroring or republishing** of the database, sprites or site without
+  proper credit and prior written permission.
+- **Commercial use requires a paid licence** — contact `akashwastakenfr@gmail.com`.
+
+Third-party data and sprites come from [FC Prizee](https://fifaprizee.com/22/); see
+[ATTRIBUTION.md](ATTRIBUTION.md). FIFA Mobile 23 and all associated names, logos and artwork
+belong to EA Sports and their respective owners. This is an unofficial reference project, not
+affiliated with EA or FIFA.

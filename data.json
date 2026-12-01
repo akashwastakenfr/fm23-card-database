@@ -33,7 +33,7 @@
    "background_anim": "assets/anim/playercardui_worldcup_tournament_TOURNAMENT_LEGENDARY_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_129.png",
-   "render": "",
+   "render": "assets/renders/p224158.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "108",
@@ -80,7 +80,7 @@
    "background_anim": "assets/anim/playercardui_worldcup_tournament_TOURNAMENT_LEGENDARY_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_38.png",
-   "render": "",
+   "render": "assets/renders/p212198.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "108",
@@ -127,7 +127,7 @@
    "background_anim": "assets/anim/playercardui_worldcup_tournament_TOURNAMENT_LEGENDARY_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_14.png",
-   "render": "",
+   "render": "assets/renders/p252371.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "108",
@@ -174,7 +174,7 @@
    "background_anim": "assets/anim/playercardui_worldcup_tournament_TOURNAMENT_LEGENDARY_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_34.png",
-   "render": "",
+   "render": "assets/renders/p242516.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "108",
@@ -221,7 +221,7 @@
    "background_anim": "assets/anim/playercardui_worldcup_tournament_TOURNAMENT_LEGENDARY_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_18.png",
-   "render": "",
+   "render": "assets/renders/p194765.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "108",
@@ -268,7 +268,7 @@
    "background_anim": "assets/anim/playercardui_worldcup_tournament_TOURNAMENT_LEGENDARY_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_10.png",
-   "render": "",
+   "render": "assets/renders/p251517.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "108",
@@ -315,7 +315,7 @@
    "background_anim": "assets/anim/playercardui_worldcup_tournament_TOURNAMENT_LEGENDARY_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_129.png",
-   "render": "",
+   "render": "assets/renders/p235212.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "108",
@@ -362,7 +362,7 @@
    "background_anim": "assets/anim/playercardui_worldcup_tournament_TOURNAMENT_LEGENDARY_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_52.png",
-   "render": "",
+   "render": "assets/renders/p246191.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "108",
@@ -409,7 +409,7 @@
    "background_anim": "assets/anim/playercardui_worldcup_tournament_TOURNAMENT_LEGENDARY_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_52.png",
-   "render": "",
+   "render": "assets/renders/p202811.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "108",
@@ -446,7 +446,7 @@
    "background_anim": "assets/anim/playercardui_worldcup_tournament_TOURNAMENT_LEGENDARY_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_52.png",
-   "render": "",
+   "render": "assets/renders/p202811.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "108",
@@ -483,7 +483,7 @@
    "background_anim": "assets/anim/playercardui_worldcup_tournament_TOURNAMENT_LEGENDARY_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_18.png",
-   "render": "",
+   "render": "assets/renders/p231747.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "108",
@@ -530,7 +530,7 @@
    "background_anim": "assets/anim/playercardui_worldcup_tournament_TOURNAMENT_LEGENDARY_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_18.png",
-   "render": "",
+   "render": "assets/renders/p231747.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "108",
@@ -577,7 +577,7 @@
    "background_anim": "assets/anim/playercardui_worldcup_tournament_TOURNAMENT_LEGENDARY_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_52.png",
-   "render": "",
+   "render": "assets/renders/p158023.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "108",
@@ -624,7 +624,7 @@
    "background_anim": "assets/anim/playercardui_worldcup_tournament_TOURNAMENT_LEGENDARY_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_52.png",
-   "render": "",
+   "render": "assets/renders/p158023.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "108",
@@ -671,7 +671,7 @@
    "background_anim": "assets/anim/playercardui_worldcup_tournament_TOURNAMENT_LEGENDARY_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_10.png",
-   "render": "",
+   "render": "assets/renders/p177003.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "108",
@@ -718,7 +718,7 @@
    "background_anim": "assets/anim/playercardui_worldcup_tournament_TOURNAMENT_LEGENDARY_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_54.png",
-   "render": "",
+   "render": "assets/renders/p231943.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "108",
@@ -765,7 +765,7 @@
    "background_anim": "assets/anim/playercardui_worldcup_tournament_TOURNAMENT_LEGENDARY_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_14.png",
-   "render": "",
+   "render": "assets/renders/p203574.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "108",
@@ -812,7 +812,7 @@
    "background_anim": "assets/anim/playercardui_worldcup_tournament_TOURNAMENT_LEGENDARY_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_54.png",
-   "render": "",
+   "render": "assets/renders/p164240.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "108",
@@ -859,7 +859,7 @@
    "background_anim": "assets/anim/playercardui_worldcup_tournament_TOURNAMENT_LEGENDARY_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_18.png",
-   "render": "",
+   "render": "assets/renders/p232656.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "108",
@@ -906,7 +906,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_BELGIAN_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_7.png",
-   "render": "",
+   "render": "assets/renders/p192119.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "106",
@@ -943,7 +943,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_HOLLAND_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_34.png",
-   "render": "",
+   "render": "assets/renders/p228702.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "106",
@@ -990,7 +990,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_MOROCCO_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_129.png",
-   "render": "",
+   "render": "assets/renders/p235212.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "106",
@@ -1037,7 +1037,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_ENGLAND_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_14.png",
-   "render": "",
+   "render": "assets/renders/p202126.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "106",
@@ -1084,7 +1084,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_ENGLAND_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_14.png",
-   "render": "",
+   "render": "assets/renders/p202126.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "106",
@@ -1131,7 +1131,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_GERMAN_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_21.png",
-   "render": "",
+   "render": "assets/renders/p212622.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "106",
@@ -1178,7 +1178,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_SENEGAL_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_136.png",
-   "render": "",
+   "render": "assets/renders/p201024.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "106",
@@ -1225,7 +1225,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_POLISH_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_37.png",
-   "render": "",
+   "render": "assets/renders/p188545.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "106",
@@ -1272,7 +1272,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_FRANCE_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_18.png",
-   "render": "",
+   "render": "assets/renders/p231747.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "106",
@@ -1319,7 +1319,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_FRANCE_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_18.png",
-   "render": "",
+   "render": "assets/renders/p231747.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "106",
@@ -1366,7 +1366,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_ARGENTINA_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_52.png",
-   "render": "",
+   "render": "assets/renders/p158023.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "106",
@@ -1413,7 +1413,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_ARGENTINA_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_52.png",
-   "render": "",
+   "render": "assets/renders/p158023.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "106",
@@ -1460,7 +1460,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_CROATIAN_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_10.png",
-   "render": "",
+   "render": "assets/renders/p177003.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "106",
@@ -1507,7 +1507,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_BRAZILIAN_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_54.png",
-   "render": "",
+   "render": "assets/renders/p190871.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "106",
@@ -1554,7 +1554,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_BRAZILIAN_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_54.png",
-   "render": "",
+   "render": "assets/renders/p190871.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "106",
@@ -1601,7 +1601,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_PORTUGAL_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_38.png",
-   "render": "",
+   "render": "assets/renders/p20801.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "106",
@@ -1648,7 +1648,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_PORTUGAL_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_38.png",
-   "render": "",
+   "render": "assets/renders/p20801.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "106",
@@ -1695,7 +1695,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_KOREAN_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_167.png",
-   "render": "",
+   "render": "assets/renders/p200104.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "106",
@@ -1742,7 +1742,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_KOREAN_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_167.png",
-   "render": "",
+   "render": "assets/renders/p200104.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "106",
@@ -1789,7 +1789,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_BRAZILIAN_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_54.png",
-   "render": "",
+   "render": "assets/renders/p238794.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "106",
@@ -1836,7 +1836,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_HOLLAND_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_34.png",
-   "render": "",
+   "render": "assets/renders/p208920.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "105",
@@ -1883,7 +1883,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_PORTUGAL_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_38.png",
-   "render": "",
+   "render": "assets/renders/p212198.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "105",
@@ -1930,7 +1930,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_ENGLAND_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_14.png",
-   "render": "",
+   "render": "assets/renders/p252371.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "105",
@@ -1977,7 +1977,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_PORTUGAL_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_38.png",
-   "render": "",
+   "render": "assets/renders/p218667.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "105",
@@ -2024,7 +2024,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_SPANISH_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_45.png",
-   "render": "",
+   "render": "assets/renders/p204963.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "105",
@@ -2071,7 +2071,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_BRAZILIAN_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_54.png",
-   "render": "",
+   "render": "assets/renders/p200145.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "105",
@@ -2118,7 +2118,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_CANADA_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_70.png",
-   "render": "",
+   "render": "assets/renders/p234396.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "105",
@@ -2165,7 +2165,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_CANADA_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_70.png",
-   "render": "",
+   "render": "assets/renders/p234396.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "105",
@@ -2212,7 +2212,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_BELGIAN_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_7.png",
-   "render": "",
+   "render": "assets/renders/p192985.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "105",
@@ -2259,7 +2259,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_BELGIAN_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_7.png",
-   "render": "",
+   "render": "assets/renders/p192985.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "105",
@@ -2306,7 +2306,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_DANISH_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_13.png",
-   "render": "",
+   "render": "assets/renders/p193283.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "105",
@@ -2353,7 +2353,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_ARGENTINA_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_52.png",
-   "render": "",
+   "render": "assets/renders/p183898.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "105",
@@ -2400,7 +2400,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_BELGIAN_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_7.png",
-   "render": "",
+   "render": "assets/renders/p183277.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "105",
@@ -2447,7 +2447,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_BRAZILIAN_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_54.png",
-   "render": "",
+   "render": "assets/renders/p233927.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "105",
@@ -2494,7 +2494,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_ARGENTINA_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_52.png",
-   "render": "",
+   "render": "assets/renders/p231478.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "105",
@@ -2541,7 +2541,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_SENEGAL_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_136.png",
-   "render": "",
+   "render": "assets/renders/p208722.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "105",
@@ -2588,7 +2588,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_SENEGAL_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_136.png",
-   "render": "",
+   "render": "assets/renders/p208722.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "105",
@@ -2635,7 +2635,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_BRAZILIAN_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_54.png",
-   "render": "",
+   "render": "assets/renders/p207865.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "105",
@@ -2682,7 +2682,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_BRAZILIAN_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_54.png",
-   "render": "",
+   "render": "assets/renders/p207865.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "105",
@@ -2729,7 +2729,7 @@
    "background_anim": "assets/anim/playercardui_worldcup_tournament_legendary_TOURNAMENT_LEGENDARY_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_18.png",
-   "render": "",
+   "render": "assets/renders/p231747.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "105",
@@ -2776,7 +2776,7 @@
    "background_anim": "assets/anim/playercardui_worldcupstar_legendary_STARLEGENDARY_USA_LOOP.png",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_95.png",
-   "render": "",
+   "render": "assets/renders/p238744.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "105",
@@ -2823,7 +2823,7 @@
    "background_anim": "",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_52.png",
-   "render": "",
+   "render": "assets/renders/p158023.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "91",
@@ -2870,7 +2870,7 @@
    "background_anim": "",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_38.png",
-   "render": "",
+   "render": "assets/renders/p20801.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "90",
@@ -2917,7 +2917,7 @@
    "background_anim": "",
    "badge": "assets/badges/program_17_WC_QLF.png",
    "flag": "assets/flags/flags_128x128_F_54.png",
-   "render": "",
+   "render": "assets/renders/p190871.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "89",
@@ -2964,7 +2964,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_MOMENT_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L241.png",
    "flag": "assets/flags/flags_128x128_F_60.png",
-   "render": "",
+   "render": "assets/renders/p253163.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "113",
@@ -3011,7 +3011,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_MOMENT_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L240.png",
    "flag": "assets/flags/flags_128x128_F_7.png",
-   "render": "",
+   "render": "assets/renders/p208418.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "113",
@@ -3058,7 +3058,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_MOMENT_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L112996.png",
    "flag": "assets/flags/flags_128x128_F_27.png",
-   "render": "",
+   "render": "assets/renders/p138956.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "113",
@@ -3105,7 +3105,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_MOMENT_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L45.png",
    "flag": "assets/flags/flags_128x128_F_52.png",
-   "render": "",
+   "render": "assets/renders/p183898.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "113",
@@ -3152,7 +3152,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_MOMENT_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L21.png",
    "flag": "assets/flags/flags_128x128_F_21.png",
-   "render": "",
+   "render": "assets/renders/p209658.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "113",
@@ -3199,7 +3199,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_MOMENT_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L10.png",
    "flag": "assets/flags/flags_128x128_F_45.png",
-   "render": "",
+   "render": "assets/renders/p212218.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "113",
@@ -3246,7 +3246,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_MOMENT_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L44.png",
    "flag": "assets/flags/flags_128x128_F_7.png",
-   "render": "",
+   "render": "assets/renders/p192505.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "113",
@@ -3293,7 +3293,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_MOMENT_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L73.png",
    "flag": "assets/flags/flags_128x128_F_54.png",
-   "render": "",
+   "render": "assets/renders/p190871.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "113",
@@ -3340,7 +3340,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_MOMENT_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L22.png",
    "flag": "assets/flags/flags_128x128_F_21.png",
-   "render": "",
+   "render": "assets/renders/p188350.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "113",
@@ -3387,7 +3387,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_MOMENT_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L18.png",
    "flag": "assets/flags/flags_128x128_F_167.png",
-   "render": "",
+   "render": "assets/renders/p200104.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "113",
@@ -3434,7 +3434,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_LIVE_LOW_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L22.png",
    "flag": "assets/flags/flags_128x128_F_14.png",
-   "render": "",
+   "render": "assets/renders/p252371.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -3481,7 +3481,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_LIVE_LOW_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L22.png",
    "flag": "assets/flags/flags_128x128_F_14.png",
-   "render": "",
+   "render": "assets/renders/p252371.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -3528,7 +3528,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_LIVE_LOW_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L243.png",
    "flag": "assets/flags/flags_128x128_F_18.png",
-   "render": "",
+   "render": "assets/renders/p165153.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -3575,7 +3575,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_LIVE_LOW_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L243.png",
    "flag": "assets/flags/flags_128x128_F_18.png",
-   "render": "",
+   "render": "assets/renders/p165153.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -3622,7 +3622,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_LIVE_LOW_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L10.png",
    "flag": "assets/flags/flags_128x128_F_38.png",
-   "render": "",
+   "render": "assets/renders/p218667.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -3669,7 +3669,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_LIVE_LOW_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L10.png",
    "flag": "assets/flags/flags_128x128_F_38.png",
-   "render": "",
+   "render": "assets/renders/p218667.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -3716,7 +3716,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_LIVE_LOW_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L112139.png",
    "flag": "assets/flags/flags_128x128_F_38.png",
-   "render": "",
+   "render": "assets/renders/p20801.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -3763,7 +3763,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_LIVE_LOW_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L112139.png",
    "flag": "assets/flags/flags_128x128_F_38.png",
-   "render": "",
+   "render": "assets/renders/p20801.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -3810,7 +3810,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_LIVE_LOW_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L11.png",
    "flag": "assets/flags/flags_128x128_F_54.png",
-   "render": "",
+   "render": "assets/renders/p200145.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -3857,7 +3857,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_LIVE_LOW_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L11.png",
    "flag": "assets/flags/flags_128x128_F_54.png",
-   "render": "",
+   "render": "assets/renders/p200145.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -3904,7 +3904,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_MOMENT_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L110062.png",
    "flag": "assets/flags/flags_128x128_F_52.png",
-   "render": "",
+   "render": "assets/renders/p237712.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -3951,7 +3951,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_LIVE_LOW_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L21.png",
    "flag": "assets/flags/flags_128x128_F_18.png",
-   "render": "",
+   "render": "assets/renders/p213345.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -3998,7 +3998,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_LIVE_LOW_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L21.png",
    "flag": "assets/flags/flags_128x128_F_18.png",
-   "render": "",
+   "render": "assets/renders/p213345.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -4045,7 +4045,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_LIVE_LOW_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L10.png",
    "flag": "assets/flags/flags_128x128_F_7.png",
-   "render": "",
+   "render": "assets/renders/p192985.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -4092,7 +4092,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_LIVE_LOW_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L10.png",
    "flag": "assets/flags/flags_128x128_F_7.png",
-   "render": "",
+   "render": "assets/renders/p192985.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -4139,7 +4139,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_LIVE_LOW_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L64.png",
    "flag": "assets/flags/flags_128x128_F_108.png",
-   "render": "",
+   "render": "assets/renders/p216320.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -4186,7 +4186,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_LIVE_LOW_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L64.png",
    "flag": "assets/flags/flags_128x128_F_108.png",
-   "render": "",
+   "render": "assets/renders/p216320.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -4233,7 +4233,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_MOMENT_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L21.png",
    "flag": "assets/flags/flags_128x128_F_21.png",
-   "render": "",
+   "render": "assets/renders/p206113.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -4280,7 +4280,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_LIVE_LOW_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L240.png",
    "flag": "assets/flags/flags_128x128_F_18.png",
-   "render": "",
+   "render": "assets/renders/p194765.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -4327,7 +4327,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_LIVE_LOW_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L240.png",
    "flag": "assets/flags/flags_128x128_F_18.png",
-   "render": "",
+   "render": "assets/renders/p194765.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -4374,7 +4374,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_LIVE_LOW_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L10.png",
    "flag": "assets/flags/flags_128x128_F_36.png",
-   "render": "",
+   "render": "assets/renders/p239085.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -4421,7 +4421,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_LIVE_LOW_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L10.png",
    "flag": "assets/flags/flags_128x128_F_36.png",
-   "render": "",
+   "render": "assets/renders/p239085.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -4468,7 +4468,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_MOMENT_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L5.png",
    "flag": "assets/flags/flags_128x128_F_21.png",
-   "render": "",
+   "render": "assets/renders/p235790.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -4515,7 +4515,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_LIVE_LOW_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L47.png",
    "flag": "assets/flags/flags_128x128_F_18.png",
-   "render": "",
+   "render": "assets/renders/p232656.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -4562,7 +4562,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_LIVE_LOW_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L47.png",
    "flag": "assets/flags/flags_128x128_F_18.png",
-   "render": "",
+   "render": "assets/renders/p232656.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -4609,7 +4609,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_MOMENT_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L111651.png",
    "flag": "assets/flags/flags_128x128_F_27.png",
-   "render": "",
+   "render": "assets/renders/p198219.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -4656,7 +4656,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_MOMENT_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L5.png",
    "flag": "assets/flags/flags_128x128_F_14.png",
-   "render": "",
+   "render": "assets/renders/p238074.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -4703,7 +4703,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_LIVE_LOW_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L116365.png",
    "flag": "assets/flags/flags_128x128_F_167.png",
-   "render": "",
+   "render": "assets/renders/p237086.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -4750,7 +4750,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_LIVE_LOW_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L116365.png",
    "flag": "assets/flags/flags_128x128_F_167.png",
-   "render": "",
+   "render": "assets/renders/p237086.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -4797,7 +4797,7 @@
    "background_anim": "assets/anim/playercardui_tots23_s7_TOTS23_LIVE_LOW_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L21.png",
    "flag": "assets/flags/flags_128x128_F_21.png",
-   "render": "",
+   "render": "assets/renders/p212622.png",
    "text_color": "white",
    "stats": {
     "T_OVR": "112",
@@ -4844,7 +4844,7 @@
    "background_anim": "assets/anim/playercardui_titanicon23_s7_TITANICONHIGH_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L240.png",
    "flag": "assets/flags/flags_128x128_F_60.png",
-   "render": "",
+   "render": "assets/renders/p266691.png",
    "text_color": "#4a3f1b",
    "stats": {
     "T_OVR": "116",
@@ -4891,7 +4891,7 @@
    "background_anim": "assets/anim/playercardui_titanicon23_s7_TITANICONHIGH_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L21.png",
    "flag": "assets/flags/flags_128x128_F_54.png",
-   "render": "",
+   "render": "assets/renders/p266690.png",
    "text_color": "#4a3f1b",
    "stats": {
     "T_OVR": "115",
@@ -4938,7 +4938,7 @@
    "background_anim": "assets/anim/playercardui_titanicon23_s7_TITANICONHIGH_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L10.png",
    "flag": "assets/flags/flags_128x128_F_108.png",
-   "render": "",
+   "render": "assets/renders/p20289.png",
    "text_color": "#4a3f1b",
    "stats": {
     "T_OVR": "115",
@@ -4985,7 +4985,7 @@
    "background_anim": "assets/anim/playercardui_titanicon23_s7_TITANICONHIGH_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L5.png",
    "flag": "assets/flags/flags_128x128_F_14.png",
-   "render": "",
+   "render": "assets/renders/p27.png",
    "text_color": "#4a3f1b",
    "stats": {
     "T_OVR": "114",
@@ -5032,7 +5032,7 @@
    "background_anim": "assets/anim/playercardui_titanicon23_s7_TITANICONHIGH_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L45.png",
    "flag": "assets/flags/flags_128x128_F_27.png",
-   "render": "",
+   "render": "assets/renders/p173210.png",
    "text_color": "#4a3f1b",
    "stats": {
     "T_OVR": "114",
@@ -5079,7 +5079,7 @@
    "background_anim": "assets/anim/playercardui_titanicon23_s7_TITANICONHIGH_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L697.png",
    "flag": "assets/flags/flags_128x128_F_95.png",
-   "render": "",
+   "render": "assets/renders/p7743.png",
    "text_color": "#4a3f1b",
    "stats": {
     "T_OVR": "113",
@@ -5126,7 +5126,7 @@
    "background_anim": "assets/anim/playercardui_titanicon23_s7_TITANICONHIGH_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L697.png",
    "flag": "assets/flags/flags_128x128_F_95.png",
-   "render": "",
+   "render": "assets/renders/p7743.png",
    "text_color": "#4a3f1b",
    "stats": {
     "T_OVR": "113",
@@ -5173,7 +5173,7 @@
    "background_anim": "assets/anim/playercardui_titanicon23_s7_TITANICONHIGH_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L9.png",
    "flag": "assets/flags/flags_128x128_F_37.png",
-   "render": "",
+   "render": "assets/renders/p44897.png",
    "text_color": "#4a3f1b",
    "stats": {
     "T_OVR": "113",
@@ -5210,7 +5210,7 @@
    "background_anim": "assets/anim/playercardui_titanicon23_s7_TITANICONHIGH_LOOP.png",
    "badge": "assets/badges/team_logos_256x256_L9.png",
    "flag": "assets/flags/flags_128x128_F_37.png",
-   "render": "",
+   "render": "assets/renders/p44897.png",
    "text_color": "#4a3f1b",
    "stats": {
     "T_OVR": "113",
