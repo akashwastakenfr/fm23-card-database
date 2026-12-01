@@ -20,8 +20,13 @@ card_ids = []
 
 # Always include these IDs even if they fall outside a program's limit.
 featured_ids = [
+    # WC icons
     19800004, 19800083, 19800548, 19801345, 19801397,
     19801659, 19801660, 19801723, 19801724, 19801855, 19801871,
+    # Icons / Trophy Titan showcase (Klose, Yashin, Matthäus, Pelé, Shevchenko)
+    30900227, 23500015, 23500005, 19801911, 19900031,
+    # Saudi legends (Al Owairan, Al Jaber)
+    180420005, 180420033,
 ]
 
 # Programs to scrape when mode = "selected".
@@ -46,3 +51,15 @@ id = 66
 key = "trophy_titan"
 name = "Trophy Titan"
 limit = 999
+
+[[programs]]
+id = 12
+key = "icons"
+name = "Icons"
+limit = 0
+
+[[programs]]
+id = 56
+key = "heroes_23"
+name = "Heroes 23"
+limit = 0
