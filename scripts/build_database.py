@@ -10,7 +10,9 @@ pulls full player stats from each player page and writes:
     data.js       window.FM_DB = {...} so the site also works from file://
     assets/       local sprite components
 
-Source: https://fifaprizee.com/22/  (FC Prizee, 2023)
+Sources:
+  * https://fifaprizee.com/22/ (FC Prizee) - stats and card sprite components
+  * https://renderz.app/22/    (RenderZ) - card-specific EA "action shot" renders
 Only reads public pages; re-running reuses cached HTML in .cache/.
 """
 
@@ -37,6 +39,7 @@ ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
 CACHE = ROOT / ".cache"
 BASE = "https://fifaprizee.com"
+RENDERZ = "https://renderz.app"
 
 DEFAULT_PROGRAMS = [
     {"id": 42, "key": "world_cup", "name": "World Cup", "limit": 60},
@@ -282,6 +285,27 @@ def parse_player_detail(pid: int) -> dict:
         "nation_map": nation_map,
         "tradable": tradable,
     }
+
+
+def action_shot_url(card_id: int) -> str:
+    """Find the card-specific EA 'action shot' render on RenderZ.
+
+    FC Prizee only carries generic standing portraits. RenderZ (which uses the
+    same card IDs) exposes the original card art as an <img class="action-shot">
+    pointing at EA's CDN, e.g. p158023_TOTT3.png for the 108 World Cup Messi.
+    Returns an empty string when no card-specific art is available.
+    """
+    try:
+        page = text_of(get(f"{RENDERZ}/22/player/{card_id}", f"renderz_{card_id}.html"))
+    except RuntimeError:
+        return ""
+    for tag in re.findall(r"<img\b[^>]*>", page):
+        if "action-shot" in tag:
+            match = re.search(r'src="([^"]+)"', tag)
+            if match:
+                url = unescape(match.group(1))
+                return url.split("?", 1)[0]
+    return ""
 
 
 def download_asset(url: str, kind: str) -> str:
@@ -536,6 +560,11 @@ def main() -> None:
     print(f"[*] Fetching details for {len(selected)} players ...", flush=True)
     for index, card in enumerate(selected, 1):
         card["detail"] = parse_player_detail(card["id"])
+        # Card-specific artwork (trophy celebrations, golden boots, etc.)
+        card["generic_render_url"] = card["render_url"]
+        shot = action_shot_url(card["id"])
+        if shot:
+            card["render_url"] = shot
         if index % 25 == 0:
             print(f"    {index}/{len(selected)}", flush=True)
 
@@ -555,7 +584,14 @@ def main() -> None:
             if not url:
                 card[field] = ""
                 continue
-            path = download_asset(url, kind)
+            try:
+                path = download_asset(url, kind)
+            except RuntimeError:
+                if field != "render" or not card.get("generic_render_url"):
+                    raise
+                # Rare missing action shot: fall back to the generic portrait.
+                url = card["generic_render_url"]
+                path = download_asset(url, kind)
             card[field] = path
             if path and path not in asset_paths:
                 local = ROOT / path
@@ -578,6 +614,7 @@ def main() -> None:
     payload = {
         "title": "FIFA Mobile 23 Card Database",
         "source": "https://fifaprizee.com/22/",
+        "art_source": "https://renderz.app/22/",
         "programs": [
             {"id": p["id"], "key": p["key"], "name": p["name"]} for p in programs
         ],

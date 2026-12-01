@@ -2,10 +2,10 @@
 
 ## Data and card sprites
 
-All player card data and card sprite components (backgrounds, animated card overlays, club and
-program badges, nation flags and player renders) in this repository were fetched from:
+All player card data and card sprite components in this repository were fetched from:
 
-- **FC Prizee** — https://fifaprizee.com/22/
+- **FC Prizee** — https://fifaprizee.com/22/ — stats and card sprite components
+- **RenderZ** — https://renderz.app/22/ — card-specific "action shot" renders
 
 Specific sources used by `scripts/build_database.py`:
 
@@ -13,7 +13,10 @@ Specific sources used by `scripts/build_database.py`:
   `?id=58` (TOTS 2023), `?id=66` (Trophy Titan)
 - Player detail pages: `https://fifaprizee.com/22/p/<id>`
 - Static sprites: `https://fifaprizee.com/assets/cards/download_22/...`
-- Player renders: `https://eaassets-a.akamaihd.net/fifa/u/f/fm22/prod/s/static/players/players_23/...`
+- Card-specific renders: scraped from `https://renderz.app/22/player/<id>` and downloaded
+  from EA's CDN (`https://eaassets-a.akamaihd.net/fifa/u/f/fm22/prod/s/static/players/players_23/...`,
+  e.g. `p158023_TOTT3.png`, `p231747_TOTT2.png`). These are the original pose renders
+  (World Cup trophy celebrations, golden boot, etc.).
 
 Each downloaded file's origin URL and SHA-256 hash is recorded in the `assets` table of
 `database.db`.

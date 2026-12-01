@@ -25,7 +25,8 @@ database schema, scraper/configuration, and the assembled database file.
 
 4. THIRD-PARTY CONTENT
    Player data and card sprites were sourced from FC Prizee
-   (https://fifaprizee.com/22/). FIFA Mobile 23, player names, clubs, logos,
+   (https://fifaprizee.com/22/); card-specific action-shot renders were sourced
+   via RenderZ (https://renderz.app/22/) from EA's CDN. FIFA Mobile 23, player names, clubs, logos,
    likenesses and card artwork belong to EA Sports, FIFA, FIFPRO and the
    respective clubs and leagues. Those materials are not ours; their owners'
    rights remain unaffected. See ATTRIBUTION.md.

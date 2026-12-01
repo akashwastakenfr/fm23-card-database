@@ -148,8 +148,11 @@ The rest of the pipeline is the same regardless of configuration:
 2. Keeps cards per the rules above (highest OVR first, plus any featured IDs).
 3. Fetches each player's detail page: 41 attributes, skill boost, club, nation (mapped from
    the flag number) and tradable status (detected from market price data).
-4. Downloads card sprites into `assets/` and records their hashes.
-5. Writes `data.json`, `data.js` and `database.db` from scratch.
+4. Looks up each card's original "action shot" render (trophy celebrations, golden boots,
+   etc.) on [RenderZ](https://renderz.app/22/), downloading the image from EA's CDN. Falls
+   back to the generic portrait if a card has no special art.
+5. Downloads card sprites into `assets/` and records their hashes.
+6. Writes `data.json`, `data.js` and `database.db` from scratch.
 
 Raw HTML is cached in `.cache/` (git-ignored), so re-runs are fast and resilient. To force a
 fresh scrape, delete `.cache/`. The website itself also lets a visitor choose cards live via
@@ -178,7 +181,8 @@ This project is **not public-domain**. See [LICENSE](LICENSE) for the full terms
   proper credit and prior written permission.
 - **Commercial use requires a paid licence** — contact `akashwastakenfr@gmail.com`.
 
-Third-party data and sprites come from [FC Prizee](https://fifaprizee.com/22/); see
+Third-party data and sprites come from [FC Prizee](https://fifaprizee.com/22/), with
+card-specific action-shot renders via [RenderZ](https://renderz.app/22/); see
 [ATTRIBUTION.md](ATTRIBUTION.md). FIFA Mobile 23 and all associated names, logos and artwork
 belong to EA Sports and their respective owners. This is an unofficial reference project, not
 affiliated with EA or FIFA.
