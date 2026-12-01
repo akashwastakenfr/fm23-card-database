@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FIFA Mobile 23 — Card Database</title>
+  <meta name="description" content="FIFA Mobile 23 World Cup, TOTS and Trophy Titan card database. Browse players, stats and card designs, and download the SQLite database.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <div>
+        <h1>FIFA Mobile 23</h1>
+        <p class="sub">World Cup · TOTS 2023 · Trophy Titan — players, stats &amp; card designs</p>
+      </div>
+      <a class="download" href="database.db" download>Download database.db</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="tools" aria-label="Filters">
+      <label class="field">
+        <span>Search</span>
+        <input id="search" type="search" placeholder="Player name, club or nation" autocomplete="off">
+      </label>
+      <label class="field">
+        <span>Program</span>
+        <select id="program"><option value="all">All programs</option></select>
+      </label>
+      <label class="field">
+        <span>Sort</span>
+        <select id="sort">
+          <option value="ovr">Highest OVR</option>
+          <option value="ovr-asc">Lowest OVR</option>
+          <option value="name">Name A–Z</option>
+          <option value="id">Card ID</option>
+        </select>
+      </label>
+      <span class="count" id="count" aria-live="polite"></span>
+    </section>
+
+    <section id="grid" class="grid" aria-label="Player cards"></section>
+    <p id="empty" class="empty" hidden>No players match those filters.</p>
+  </main>
+
+  <footer class="wrap foot">
+    <span>Card sprites and player data: <a href="https://fifaprizee.com/22/" rel="noopener noreferrer">FC Prizee</a>.</span>
+    <span>Fan-made reference project. Not affiliated with EA or FIFA.</span>
+  </footer>
+
+  <div id="modal" class="modal" hidden role="dialog" aria-modal="true" aria-label="Player details">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-body">
+      <button class="close" type="button" data-close aria-label="Close">×</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
